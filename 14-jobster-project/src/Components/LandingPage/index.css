@@ -1,0 +1,32 @@
+.landing-page-container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.landing-page-logo-container{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width:130px;
+}
+.landing-page-info-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width:100%;
+}
+.landing-page-info{
+    width:600px;
+}
+.j-logo{
+    height:40px;
+    width:40px;
+    border-radius:10px;
+}
+
+.main-image{
+    height:350px;
+    width:300px;
+
+}

@@ -1,0 +1,23 @@
+.unordered-list{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    background-color:lightcyan;
+    /* width:100vw;
+    height:100vh; */
+}
+.image{
+    height:60px;
+    width:100px;
+    border-radius:60px;
+    margin-top:10px;
+}
+.list-item{
+    background:white;
+    height:150px;
+    width:200px;
+    border-radius:20px;
+    margin-bottom:10px;
+    margin-right:10px;
+}
